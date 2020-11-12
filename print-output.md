@@ -44,6 +44,8 @@ C language দিয়ে output দেখানোর জন্য যা লি�
 
 //OUTPUT: hasan is 20 years old. His CGPA is 4.56
 
+Get Source code of this topic:
+https://github.com/zahid19/learn-c/blob/main/practice_print.c
 
 Practice Problem in this website:
 https://www.hackerrank.com/challenges/hello-world-c/problem
