@@ -2,11 +2,15 @@ C language দিয়ে output দেখানোর জন্য যা লি�
 
  যেকোনো number দেখানোর জন্য  %d  লিখতে হবে।  যেমন :
 
-`printf("%d",120);     // Output: 120`
+`printf("%d",120);`     
+
+// Output: 120
 
  যেকোনো decimal  number দেখানোর জন্য  %f   লিখতে হবে।  যেমন :
 
-`printf("%f",3.5);     // Output: 3.500000`
+`printf("%f",3.5);`
+
+// Output: 3.500000
 
  যেকোনো text দেখানোর জন্য  %s   লিখতে হবে।  যেমন :
 
@@ -14,12 +18,17 @@ C language দিয়ে output দেখানোর জন্য যা লি�
 
  নতুন লাইন এ দেখানোর জন্য  \n  লিখতে হবে।  যেমন :
 
-`printf("%s","hello"); // Output: hello`
+`printf("%s","hello"); `
 
-`printf("\n");         // Output: `
+// Output: hello
 
-`printf("%s","world"); // Output: world`
+`printf("\n"); `        
 
+// Output: 
+
+`printf("%s","world"); `
+
+// Output: world
 
  যেকোনো text,number ,decimanl number  একসাথে দেখানোর উপায় :
 
