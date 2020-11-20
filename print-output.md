@@ -14,7 +14,9 @@ C language দিয়ে output দেখানোর জন্য যা লি�
 
  যেকোনো text দেখানোর জন্য  %s   লিখতে হবে।  যেমন :
 
-`printf("%s","hello"); // Output: hello`
+`printf("%s","hello"); `
+
+// Output: hello
 
  নতুন লাইন এ দেখানোর জন্য  \n  লিখতে হবে।  যেমন :
 
